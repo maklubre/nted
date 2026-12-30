@@ -1,4 +1,4 @@
 {
-  "baseUrl": "http://hamjicloud.smasnug.web.id:2006",
-  "wsUrl": "ws://hamjicloud.smasnug.web.id:2006"
+  "baseUrl": "http://dpanel.skylow.dpdns.org:2032",
+  "wsUrl": "ws://panel.skylow.dpdns.org:2032"
 }
